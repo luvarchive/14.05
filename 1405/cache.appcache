@@ -1,0 +1,15 @@
+CACHE MANIFEST
+# rev 24
+# rev 7
+
+index.html
+f.ttf
+goldhen.bin
+rpc_worker.js
+
+NETWORK:
+*
+
+FALLBACK:
+index.html index.html
+
