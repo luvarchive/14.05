@@ -1,13 +1,14 @@
-﻿# Personal PS4 host
+PS4 14.05 Host
 
-This is a GitHub Pages-ready copy of the AGPL-3.0 licensed PS4 host by X-F1REBALL-X. The upstream host includes GoldHEN v2.4b19.3 for firmware 14.05 and v2.4b19 for firmware 9.00–14.04. Original exploit and payload credits are listed in `LICENSE` and the source files.
+A static browser host for PS4 firmware 9.00–14.05.
 
-## Publish with GitHub Pages
+## GoldHEN payloads
 
-1. Create an empty public repository in your GitHub account. Choose any repository name.
-2. Upload the contents of this folder to the repository root, keeping the `host/` folder and all files in it intact. The root `index.html` redirects to `host/index.html`.
-3. In the repository, open **Settings → Pages**.
-4. Under **Build and deployment**, choose **Deploy from a branch**, select your default branch and **/(root)**, then save.
-5. Wait for GitHub Pages to finish deploying. Your host URL will be `https://YOUR-USERNAME.github.io/REPOSITORY-NAME/`.
+- Firmware 9.00–14.04: GoldHEN v2.4b19
+- Firmware 14.05: GoldHEN v2.4b19.3
 
-Keep the full directory structure: the firmware-specific 14.05 page and its `goldhen.bin` are under `host/1405/`. Replacing or relocating individual files can break the exploit host. The original README and AGPL-3.0 license are retained in this folder.
+The host detects the console firmware and uses the matching page and payload. The 14.05 files are in `host/1405/`.
+
+## Credits and license
+
+This project is based on the AGPL-3.0 licensed host by X-F1REBALL-X. See [LICENSE](LICENSE) and the source files for license terms and credits to the exploit and GoldHEN contributors.
